@@ -1,0 +1,238 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to bottom, #d6ecff, #ffffff);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    width: 700px;
+    background: #fff;
+    border-radius: 12px;
+    padding: 30px;
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.step {
+    display: none;
+    animation: fadeIn 0.5s;
+}
+
+.step.active {
+    display: block;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.indicator {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+    gap: 10px;
+}
+
+.dot {
+    width: 30px;
+    height: 6px;
+    border-radius: 3px;
+    background: #ccc;
+    transition: background 0.3s;
+}
+
+.dot.active {
+    background: #ff4d4d;
+}
+
+.btn {
+    background: #007bff;
+    color: #fff;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #0056b3;
+}
+
+.question-box {
+    margin: 20px 0;
+}
+
+.option {
+    display: inline-block;
+    padding: 10px 14px;
+    margin: 8px;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.option:hover {
+    border-color: #007bff;
+}
+
+.option.active {
+    background: #ffe6e6;
+    border-color: #ff4d4d;
+    color: #007bff;
+}
+.header-box {
+    background: #f0f8ff;
+    border: 1px solid #cce7ff;
+    padding: 0 10px 0 10px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    text-align: center;
+    color: #0281e0;
+    font-size: 14px;
+}
+
+.form-section {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+.birthday-inputs {
+    display: flex;
+    gap: 10px;
+}
+
+.birthday-inputs input,
+.birthday-inputs select {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+.levels {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.level {
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    padding: 5px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.level h3 {
+    color: #0281e0;
+    font-size: 16px;
+}
+
+.level p {
+    color: #0281e0;
+    font-size: 12px;
+}
+
+.level:hover {
+    border-color: #007bff;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.level.active {
+    background: #e6f0ff;
+    border-color: #007bff;
+}
+
+.title {
+    background: #f3f9ff;
+    border: 1px solid #cce4ff;
+    border-radius: 10px;
+    padding: 15px;
+    margin-bottom: 15px;
+    color: #0073e6;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+h3 {
+    margin-bottom: 20px;
+    font-size: 14px;
+    color: #333;
+}
+
+.options {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    margin-bottom: 25px;
+}
+
+.option {
+    padding: 10px 14px;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    background: #fff;
+    cursor: pointer;
+    font-size: 15px;
+    text-align: center;
+    transition: all 0.3s;
+}
+
+.option:hover {
+    border-color: #007bff;
+}
+
+.option.active {
+    background: #ffe6e6;
+    border-color: #ff4d4d;
+    color: #007bff;
+    font-weight: bold;
+}
+
+.optionss {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.optionn {
+    padding: 14px 18px;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    background: #fff;
+    cursor: pointer;
+    font-size: 15px;
+    text-align: center;
+    transition: all 0.3s;
+}
+
+.optionn:hover {
+    border-color: #007bff;
+}
+
+.optionn.active {
+    background: #ffe6e6;
+    border-color: #ff4d4d;
+    color: #007bff;
+    font-weight: bold;
+}

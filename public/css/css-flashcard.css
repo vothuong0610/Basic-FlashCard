@@ -1,0 +1,7 @@
+.main-content {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.background-gradient {
+  background: linear-gradient(to bottom, #0288f0, #66b9f8);
+}

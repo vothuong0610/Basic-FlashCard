@@ -1,0 +1,173 @@
+#friends {
+    font-family: "Poppins", sans-serif;
+    color: #222;
+    padding: 30px;
+}
+
+.friends-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.friends-title {
+    font-size: 26px;
+    font-weight: 700;
+    color: #1a1a1a;
+}
+
+.friends-search-box {
+    position: relative;
+    width: 280px;
+}
+
+.friends-search-input {
+    width: 100%;
+    padding: 10px 40px 10px 15px;
+    border-radius: 25px;
+    border: 1px solid #ccc;
+    background: #fff;
+    outline: none;
+    transition: 0.3s;
+}
+
+.friends-search-input:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 6px rgba(0, 123, 255, 0.4);
+}
+
+.friends-search-icon {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #777;
+}
+
+.friends-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 25px;
+}
+
+.friends-card {
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    padding: 20px;
+    transition: all 0.3s ease;
+}
+
+.friends-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+}
+
+.friends-card-title {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.friends-invite-item,
+.friends-suggest-item,
+.friends-item,
+.friends-birthday {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.friends-avatar {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.friends-name {
+    font-weight: 500;
+    font-size: 15px;
+}
+
+.friends-buttons {
+    display: flex;
+    gap: 10px;
+    margin-top: 5px;
+}
+
+.friends-btn {
+    padding: 6px 14px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.friends-btn.accept {
+    background: #007bff;
+    color: #fff;
+}
+
+.friends-btn.accept:hover {
+    background: #0056d2;
+}
+
+.friends-btn.delete {
+    background: #eee;
+}
+
+.friends-btn.delete:hover {
+    background: #ddd;
+}
+
+.friends-btn.add {
+    background: #00b894;
+    color: white;
+}
+
+.friends-btn.add:hover {
+    background: #019870;
+}
+
+.friends-filter-input {
+    width: 100%;
+    padding: 8px 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    margin-top: 10px;
+    outline: none;
+}
+
+.friends-custom-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.friends-custom-item {
+    padding: 10px;
+    border-radius: 8px;
+    background: #f5f7fa;
+    margin-bottom: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.friends-custom-item:hover {
+    background: #e9f0ff;
+}
+
+.friends-create-list {
+    color: #007bff;
+    font-weight: 600;
+}
+
+.friends-birthday-text {
+    font-size: 14px;
+    color: #555;
+}

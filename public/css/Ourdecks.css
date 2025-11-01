@@ -1,0 +1,103 @@
+/* ===== Our Decks Page ===== */
+.sf-our-decks-container {
+    padding: 25px 40px;
+    font-family: "Poppins", sans-serif;
+    background: #f9fbff;
+    min-height: 100vh;
+}
+
+/* Header */
+.sf-our-decks-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin-bottom: 30px;
+}
+.sf-our-decks-header h2 {
+    color: #333;
+    font-size: 1.8rem;
+    margin-bottom: 5px;
+}
+.sf-our-decks-header p {
+    color: #666;
+    margin-bottom: 15px;
+}
+
+/* Ô tìm kiếm */
+.sf-deck-search {
+    text-align: center;
+    margin-bottom: 25px;
+}
+.sf-deck-search input {
+    width: 60%;
+    padding: 10px 14px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    outline: none;
+    font-size: 0.95rem;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+.sf-deck-search input:focus {
+    border-color: #4facfe;
+    box-shadow: 0 2px 8px rgba(79, 172, 254, 0.2);
+}
+
+/* Grid chứa các bộ thẻ */
+.sf-decks-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+    gap: 25px;
+}
+
+/* Thẻ deck */
+.sf-deck-card {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+.sf-deck-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.12);
+}
+
+/* Ảnh bìa deck */
+.sf-deck-cover {
+    height: 140px;
+    background-size: cover;
+    background-position: center;
+}
+
+/* Thông tin deck */
+.sf-deck-info {
+    padding: 15px;
+}
+.sf-deck-info h3 {
+    color: #333;
+    font-size: 1.1rem;
+    margin-bottom: 5px;
+}
+.sf-deck-info p {
+    color: #666;
+    font-size: 0.9rem;
+    margin-bottom: 10px;
+}
+
+/* Nút học */
+.sf-learn-btn {
+    background: linear-gradient(90deg, #4facfe, #00f2fe);
+    border: none;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    width: 100%;
+}
+.sf-learn-btn:hover {
+    opacity: 0.9;
+}

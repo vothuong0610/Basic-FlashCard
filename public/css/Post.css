@@ -1,0 +1,365 @@
+#post {
+    font-family: "Poppins", sans-serif;
+    padding: 30px;
+    align-items: center;
+    /* position: absolute;
+    right: 300px; */
+}
+
+.post-card {
+    width: 700px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    padding: 15px;
+    align-items: center;
+    margin-bottom: 50px;
+}
+
+/* ===== FORM ĐĂNG BÀI ===== */
+.create-post-card {
+    width: 700px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+.create-post-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+}
+
+.create-post-avatar {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.create-post-input {
+    flex: 1;
+    background: #f0f2f5;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 30px;
+    font-size: 15px;
+    outline: none;
+    color: #555;
+}
+
+.create-post-input:hover {
+    background: #e8eaed;
+}
+
+/* Phần form chi tiết */
+.create-post-form {
+    margin-top: 10px;
+    border-top: 1px solid #e4e6eb;
+    padding-top: 10px;
+}
+
+.create-post-textarea {
+    width: 100%;
+    min-height: 80px;
+    resize: none;
+    border: none;
+    outline: none;
+    font-size: 15px;
+    color: #1c1e21;
+    background: #f0f2f5;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.create-post-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 10px;
+}
+
+.create-post-option {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: #65676b;
+    font-size: 14px;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+.create-post-option:hover {
+    color: #1877f2;
+}
+
+.create-post-btn {
+    background: #1877f2;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    padding: 8px 16px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.create-post-btn:hover {
+    background: #145fc4;
+}
+
+.hidden {
+    display: none;
+}
+
+/* Header */
+.post-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.post-avatar {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.post-user-info {
+    flex: 1;
+    margin-left: 10px;
+}
+
+.post-username {
+    font-size: 15px;
+    font-weight: 600;
+    margin: 0;
+}
+
+.post-group {
+    font-size: 13px;
+    color: #65676b;
+}
+
+.post-more-icon {
+    color: #65676b;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+/* Content */
+.post-content {
+    margin: 10px 0;
+}
+
+.post-text {
+    font-size: 15px;
+    color: #1c1e21;
+    line-height: 1.5;
+}
+
+/* Image */
+.post-image {
+    margin-top: 10px;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.post-img {
+    width: 100%;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+/* Actions */
+.post-actions {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border-top: 1px solid #e4e6eb;
+    border-bottom: 1px solid #e4e6eb;
+    margin-top: 10px;
+    padding: 6px 0;
+}
+
+.post-action-btn {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+    padding: 6px 14px;
+    border-radius: 6px;
+    transition: background 0.2s;
+    color: #65676b;
+    font-weight: 500;
+}
+
+.post-action-btn:hover {
+    background: #f2f2f2;
+}
+
+/* Comment */
+.post-comment-box {
+    display: flex;
+    align-items: center;
+    margin-top: 10px;
+    gap: 10px;
+}
+
+.post-comment-avatar {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.post-comment-input {
+    flex: 1;
+    border: none;
+    background: #f0f2f5;
+    border-radius: 20px;
+    padding: 8px 14px;
+    font-size: 14px;
+    outline: none;
+}
+
+.post-comment-input:focus {
+    background: #e8ebef;
+}
+
+.post-left {
+    width: 700px;
+}
+
+/* post phải */
+
+.content-post {
+    display: flex;
+    gap: 150px;
+}
+
+/* ===== Sidebar phải (Smart Flashcard) ===== */
+.sf-right-sidebar {
+    width: 320px;
+    border-left: 1px solid #e0e6f0;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    position: sticky;
+    height: fit-content;
+    font-family: "Poppins", sans-serif;
+}
+
+/* ===== Hộp chung ===== */
+.sf-box {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 15px 18px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+}
+.sf-box:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+}
+
+/* ===== Tiêu đề ===== */
+.sf-box h3 {
+    margin-bottom: 10px;
+    font-size: 1.05rem;
+    color: #333;
+    border-left: 4px solid #4facfe;
+    padding-left: 8px;
+}
+
+.sf-box input {
+    width: 100%;
+    padding: 8px 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    outline: none;
+    transition: 0.3s;
+}
+
+/* ===== Thanh tiến độ ===== */
+.sf-progress-bar {
+    width: 100%;
+    height: 10px;
+    background: #eee;
+    border-radius: 6px;
+    overflow: hidden;
+    margin-top: 8px;
+}
+.sf-progress {
+    height: 10px;
+    background: linear-gradient(90deg, #4facfe, #00f2fe);
+    border-radius: 6px;
+}
+
+/* ===== Thẻ hôm nay ===== */
+.sf-daily-card .sf-card-content {
+    background: #f1f7ff;
+    border-radius: 8px;
+    padding: 10px;
+    margin: 8px 0;
+}
+.sf-refresh-btn {
+    background: linear-gradient(90deg, #00f2fe, #4facfe);
+    border: none;
+    color: white;
+    border-radius: 6px;
+    padding: 8px 12px;
+    cursor: pointer;
+    width: 100%;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+.sf-refresh-btn:hover {
+    opacity: 0.9;
+}
+
+/* ===== Bộ thẻ nổi bật ===== */
+.sf-popular-decks ul {
+    list-style: none;
+    padding-left: 0;
+}
+.sf-popular-decks li {
+    padding: 6px 0;
+    border-bottom: 1px solid #eee;
+    color: #444;
+    font-size: 0.95rem;
+}
+.sf-popular-decks li:last-child {
+    border-bottom: none;
+}
+
+/* ===== Lịch học ===== */
+.sf-study-schedule ul {
+    list-style: none;
+    padding-left: 0;
+}
+.sf-study-schedule li {
+    padding: 5px 0;
+    font-size: 0.95rem;
+    color: #555;
+}
+
+/* ===== Trích dẫn / Động lực ===== */
+.sf-motivation blockquote {
+    font-style: italic;
+    background: #f5f9ff;
+    border-left: 4px solid #4facfe;
+    padding: 10px 12px;
+    border-radius: 6px;
+    color: #333;
+}
+.sf-motivation footer {
+    text-align: right;
+    font-size: 0.85rem;
+    color: #777;
+}
